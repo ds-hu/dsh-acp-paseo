@@ -6,9 +6,16 @@
 
 npm: [@ds-hu/dsh-acp-paseo](https://www.npmjs.com/package/@ds-hu/dsh-acp-paseo) · [@ds-hu/dsh-acp-plus](https://www.npmjs.com/package/@ds-hu/dsh-acp-plus)
 
+> [!WARNING]
+> **This project is no longer maintained.** Use the [Remote Access plugin](https://github.com/ds-hu/dsh-tailcat-remote) (`@ds-hu/dsh-tailcat-remote`) instead: it serves the DeepSeek Harness Web GUI over tailcat from a laptop, phone, or another computer, without opening a public port.
+>
+> **本项目已停止维护。** 请改用[远程访问插件](https://github.com/ds-hu/dsh-tailcat-remote)（`@ds-hu/dsh-tailcat-remote`）：它通过 tailcat 把 DeepSeek Harness 的 Web 界面带到笔记本、手机或其他电脑，无需开放公网端口。
+
 ---
 
 ## English
+
+> **Deprecated:** this project is no longer maintained. Use [`@ds-hu/dsh-tailcat-remote`](https://github.com/ds-hu/dsh-tailcat-remote) instead. The content below is kept for historical reference.
 
 ### Why choose this plugin
 
@@ -79,6 +86,8 @@ Paseo lists the DSH agent presets declared in your `acp-plus` profile (for examp
 
 ## 中文
 
+> **已停止维护：** 本仓库不再更新。请改用 [`@ds-hu/dsh-tailcat-remote`](https://github.com/ds-hu/dsh-tailcat-remote)。以下内容仅作历史参考保留。
+
 ### 为什么选择本插件
 
 本插件为 Paseo 带来真实逐 Token 流式输出、实时思考过程、跨 Profile 会话持久化与共享、新建任务时选择 DSH 预设、界面内动态切换模型以及原生交互式提问卡片。
@@ -147,6 +156,8 @@ Paseo 会列出 `acp-plus` Profile 中声明的 DSH Agent 预设（例如标准�
 ---
 
 ## 日本語
+
+> **メンテナンス終了：** 本プロジェクトは今後更新されません。代わりに [`@ds-hu/dsh-tailcat-remote`](https://github.com/ds-hu/dsh-tailcat-remote) をご利用ください。以下の内容は履歴としてのみ保持されています。
 
 ### なぜこのプラグインを選ぶのか
 
@@ -217,6 +228,8 @@ Paseo は `acp-plus` プロファイルで宣言された DSH エージェント
 
 ## Français
 
+> **Projet non maintenu :** ce dépôt n'est plus mis à jour. Utilisez plutôt [`@ds-hu/dsh-tailcat-remote`](https://github.com/ds-hu/dsh-tailcat-remote). Le contenu ci-dessous est conservé à titre historique.
+
 ### Pourquoi choisir ce plugin
 
 Ce plugin apporte un streaming fluide mot à mot, le suivi du raisonnement en direct, la persistance et le partage des sessions entre profils, la sélection des préréglages DSH lors d'une nouvelle tâche, le basculement dynamique des modèles dans l'interface et des cartes de questions interactives natives.
@@ -285,6 +298,8 @@ Paseo affiche les préréglages d'agent DSH déclarés dans votre profil `acp-pl
 ---
 
 ## 한국어
+
+> **유지보수 종료:** 이 프로젝트는 더 이상 업데이트되지 않습니다. 대신 [`@ds-hu/dsh-tailcat-remote`](https://github.com/ds-hu/dsh-tailcat-remote)를 사용하세요. 아래 내용은 기록용으로만 남겨 둡니다.
 
 ### 왜 이 플러그인을 선택해야 하는가
 
